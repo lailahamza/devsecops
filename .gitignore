@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+**/.DS_Store
+
+# Generated figures (reproducible — not versioned)
+fig4_feature_importance.png
+fig5_confusion_matrix.png
+
+# Intermediate / local outputs
+*.log
+*.tmp
+patches_latex.tex
+feature_importance.png
+
+# Raw scan outputs (large, not included in replication package)
+scan_outputs/
+*.json.bak
+
+# NVD API key (never commit secrets)
+.env
+nvd_api_key.txt
+
+# Docker build artefacts
+.dockerignore

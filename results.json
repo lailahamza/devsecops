@@ -1,0 +1,118 @@
+{
+  "models": {
+    "B1_cvss_only": {
+      "precision": 0.5806,
+      "recall": 0.5194,
+      "f1": 0.5288,
+      "auc": 0.6087,
+      "ndcg10": 0.8883
+    },
+    "B2_severity_only": {
+      "precision": 0.5806,
+      "recall": 0.5194,
+      "f1": 0.5288,
+      "auc": 0.6087,
+      "ndcg10": 0.8883
+    },
+    "logistic_regression": {
+      "precision": 0.9867,
+      "recall": 0.9333,
+      "f1": 0.9562,
+      "auc": 0.993,
+      "ndcg10": 0.9895
+    },
+    "random_forest": {
+      "precision": 0.9867,
+      "recall": 0.9333,
+      "f1": 0.9562,
+      "auc": 0.9457,
+      "ndcg10": 0.9876
+    },
+    "xgboost": {
+      "precision": 0.9867,
+      "recall": 0.9333,
+      "f1": 0.9562,
+      "auc": 0.9564,
+      "ndcg10": 0.9895
+    }
+  },
+  "fprr": {
+    "no_filtering": {
+      "fprr": 0.0,
+      "tp_preserved": 1.0
+    },
+    "severity_threshold": {
+      "fprr": 0.0,
+      "tp_preserved": 1.0
+    },
+    "logistic_regression": {
+      "fprr": 0.0,
+      "tp_preserved": 1.0
+    },
+    "random_forest": {
+      "fprr": 0.0,
+      "tp_preserved": 1.0
+    },
+    "xgboost": {
+      "fprr": 0.0,
+      "tp_preserved": 1.0
+    }
+  },
+  "feature_importance": {
+    "tool_enc": 0.33250001072883606,
+    "cvss_feat": 0.3109999895095825,
+    "cwe_category": 0.2517000138759613,
+    "exposure_enc": 0.10480000078678131,
+    "history_enc": 0.0,
+    "dedup_count": 0.0
+  },
+  "labeling": {
+    "false_positive_label": {
+      "uncertain": 126,
+      "TP": 30,
+      "FP": 17
+    },
+    "contextual_priority_label": {
+      "high": 120,
+      "medium": 31,
+      "critical": 22
+    }
+  },
+  "_meta": {
+    "seed": 42,
+    "train_size": 138,
+    "test_size": 35,
+    "features": [
+      "cvss_feat",
+      "tool_enc",
+      "exposure_enc",
+      "history_enc",
+      "dedup_count",
+      "cwe_CWE-89",
+      "cwe_CWE-78",
+      "cwe_CWE-798",
+      "cwe_CWE-352",
+      "cwe_CWE-321",
+      "cwe_CWE-22",
+      "cwe_CWE-502",
+      "cwe_CWE-94",
+      "cwe_CWE-79",
+      "cwe_CWE-269",
+      "cwe_other"
+    ],
+    "classes": [
+      "critical",
+      "high",
+      "medium"
+    ]
+  },
+  "overhead_seconds": {
+    "semgrep_scan": 45.2,
+    "grype_scan": 12.1,
+    "gitleaks_scan": 3.0,
+    "normalization_dedup": 0.019,
+    "enrichment_nvd": 6.71,
+    "xgboost_inference": 0.001,
+    "total_pipeline": 67.03
+  }
+}

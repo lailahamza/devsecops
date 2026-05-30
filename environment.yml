@@ -1,0 +1,16 @@
+name: devsecops-paper
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy=1.24.4
+  - pandas=2.0.3
+  - scikit-learn=1.3.2
+  - matplotlib=3.7.5
+  - seaborn=0.13.2
+  - scipy=1.11.4
+  - pillow=10.4.0
+  - requests=2.31.0
+  - pip:
+    - xgboost==1.7.6
